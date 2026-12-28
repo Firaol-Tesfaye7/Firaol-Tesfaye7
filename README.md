@@ -1,117 +1,171 @@
-# 👋 Hi, I'm Firaol Tesfaye
+\<!-- ═══════════════════════ HERO ═══════════════════════ -->
 
-### Computer Science Student | Full-Stack Developer | Cybersecurity Enthusiast
+\<div align="center">
 
-I enjoy designing and developing practical software solutions, exploring modern technologies, and solving real-world problems through software engineering.
+# FIRAOL TESFAYE
 
----
+### SOFTWARE DEVELOPER · COMPUTER SCIENCE STUDENT · CYBERSECURITY ENTHUSIAST
 
-## 🚀 About Me
+**Turning ideas into practical software solutions.**
 
-- 🎓 Computer Science student passionate about software engineering.
-- 💻 Interested in full-stack development, backend engineering, and cybersecurity.
-- 🔐 Exploring security analysis, threat detection, and secure application development.
-- 🛠️ Building web-based, desktop, and intelligent software applications.
-- 📚 Continuously learning and improving my technical skills.
+\<br/>
 
----
+\<a href="[https://github.com/Firaol-Tesfaye7](https://github.com/Firaol-Tesfaye7)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Firaol--Tesfaye7-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Firaol--Tesfaye7-161B22?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<img src="[https://img.shields.io/badge/Focus-Software%20Engineering-2563EB?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Engineering-2563EB?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Interest-Cybersecurity-7C3AED?style=for-the-badge](https://img.shields.io/badge/Interest-Cybersecurity-7C3AED?style=for-the-badge)" />
 
-## 🧰 Technologies & Tools
-
-**Programming Languages**
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools & Technologies**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Flex](https://img.shields.io/badge/Flex-Lexical_Analysis-6A5ACD?style=for-the-badge)
+\</div>
 
 ---
 
-## 💡 Featured Projects
+## `01` — ABOUT ME
 
-### 🏥 [Clinic Appointment Management and Emergency Triage System](https://github.com/Firaol-Tesfaye7/Clinic-Appointment-Management-and-Emergency-Triage-System)
+I'm a Computer Science student passionate about building useful, reliable, and well-designed software.
 
-A healthcare management project focused on clinic appointment scheduling, emergency triage, and improving patient workflow management.
+My interests span full-stack development, backend engineering, desktop applications, artificial intelligence, and cybersecurity. I enjoy exploring how systems work, solving technical challenges, and turning ideas into working applications.
 
-### 😷 [Face Mask Detection](https://github.com/Firaol-Tesfaye7/Face-Mask-Detection)
-
-A computer vision and machine learning project focused on detecting whether people are wearing face masks.
-
-### 🔐 [CyberLog Analyzer](https://github.com/Firaol-Tesfaye7/CyberLog-Analyzer)
-
-A cybersecurity project for log analysis and threat-indicator detection, featuring a Flex/C scanner, Python backend, Flask, SQLite, and a web dashboard.
-
-### 🚚 [Nekemte Delivery](https://github.com/Firaol-Tesfaye7/Nekemte_Delivery)
-
-A delivery management project focused on organizing delivery-related operations through a software application.
-
-### ⚙️ [C++ Source Code Lexical Analyzer](https://github.com/Firaol-Tesfaye7/cpplex)
-
-A C++17 lexical analysis project built with Flex and C, featuring token recognition, lexical error detection, and report generation.
+- 💻 Developing web and desktop applications.
+- 🔐 Exploring cybersecurity and intelligent threat detection.
+- 🧠 Interested in AI, machine learning, and computer vision.
+- 🏗️ Learning software architecture and database design.
+- 🚀 Continuously building, experimenting, and improving.
 
 ---
 
-## 📊 GitHub Statistics
+## `02` — TECHNOLOGY STACK
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Firaol-Tesfaye7&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Firaol-Tesfaye7&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top programming languages" />
-</p>
+*Technologies and tools I work with and explore.*
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Firaol-Tesfaye7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,cs,java,python,php,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,cs,java,python,php,js,ts\&theme=dark)" />
+\</p>
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind\&theme=dark)" />
+\</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,django,flask,dotnet&theme=dark](https://skillicons.dev/icons?i=nodejs,express,django,flask,dotnet\&theme=dark)" />
+\</p>
+
+### Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite\&theme=dark)" />
+\</p>
+
+### Development Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,visualstudio&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,visualstudio\&theme=dark)" />
+\</p>
 
 ---
 
-## 🎯 Current Interests
+## `03` — FEATURED PROJECTS
 
-- Full-Stack Web Application Development
-- Cybersecurity and Threat Detection
-- Software Architecture and Database Design
-- Artificial Intelligence and Machine Learning
-- Desktop Application Development
-- Building reliable and maintainable software systems
+*Selected projects that demonstrate my interests across software engineering, healthcare, computer vision, and cybersecurity.*
+
+### 🏥 01. Clinic Appointment Management and Emergency Triage System
+
+\<a href="[https://github.com/Firaol-Tesfaye7/Clinic-Appointment-Management-and-Emergency-Triage-System](https://github.com/Firaol-Tesfaye7/Clinic-Appointment-Management-and-Emergency-Triage-System)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+A healthcare software project focused on appointment management, emergency triage, and organizing clinic workflows.
+
+**Focus:** Healthcare Systems · Appointment Management · Emergency Triage
+
+### 😷 02. Face Mask Detection
+
+\<a href="[https://github.com/Firaol-Tesfaye7/Face-Mask-Detection](https://github.com/Firaol-Tesfaye7/Face-Mask-Detection)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+A computer vision and machine learning project focused on identifying whether a person is wearing a face mask.
+
+**Focus:** Python · Computer Vision · Machine Learning
+
+### 🔐 03. CyberLog Analyzer
+
+\<a href="[https://github.com/Firaol-Tesfaye7/CyberLog-Analyzer](https://github.com/Firaol-Tesfaye7/CyberLog-Analyzer)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+A cybersecurity-oriented application for analyzing system logs and identifying potential threat indicators.
+
+**Focus:** Cybersecurity · Log Analysis · Threat Detection
+
+### 🚚 04. Nekemte Delivery
+
+\<a href="[https://github.com/Firaol-Tesfaye7/Nekemte_Delivery](https://github.com/Firaol-Tesfaye7/Nekemte_Delivery)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+A software project focused on delivery operations and organizing delivery-related activities.
+
+**Focus:** Application Development · Delivery Management
+
+### ⚙️ 05. C++ Source Code Lexical Analyzer
+
+\<a href="[https://github.com/Firaol-Tesfaye7/cpplex](https://github.com/Firaol-Tesfaye7/cpplex)">
+&#x20; \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github)" />
+\</a>
+
+A C++17 lexical analysis project using Flex and C to recognize tokens, identify lexical errors, and generate reports.
+
+**Focus:** C++ · Flex · Compiler Design
 
 ---
 
-## 🤝 Connect With Me
+## `04` — GITHUB ANALYTICS
 
-<p align="center">
-  <a href="https://github.com/Firaol-Tesfaye7">
-    <img src="https://img.shields.io/badge/GitHub-Firaol--Tesfaye7-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
-  </a>
-</p>
+\<div align="center">
 
-<p align="center">
-  <i>"Building, learning, and improving one project at a time."</i>
-</p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Firaol-Tesfaye7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Firaol-Tesfaye7\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Firaol-Tesfaye7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Firaol-Tesfaye7\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=Firaol-Tesfaye7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Firaol-Tesfaye7\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## `05` — AREAS OF INTEREST
+
+| Area                       | Interests                                      |
+| -------------------------- | ---------------------------------------------- |
+| 🌐 Web Development         | Full-stack applications and backend systems    |
+| 🔐 Cybersecurity           | Security analysis and threat detection         |
+| 🤖 Artificial Intelligence | Machine learning and computer vision           |
+| 🏗️ Software Engineering   | Architecture, design, and maintainable systems |
+| 🖥️ Desktop Development    | C# and desktop application development         |
+
+---
+
+## `06` — LET'S CONNECT
+
+\<div align="center">
+
+I'm always interested in learning, collaborating, and building meaningful software.
+
+\<a href="[https://github.com/Firaol-Tesfaye7](https://github.com/Firaol-Tesfaye7)">   \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github)" /> \</a>
+
+\<br/>\<br/>
+
+**BUILD · LEARN · INNOVATE · REPEAT**
+
+*One project at a time. One improvement every day.*
+
+\</div>
